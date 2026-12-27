@@ -1,0 +1,14 @@
+{
+  "algorithm": "DBSCAN",
+  "eps": 1.25,
+  "min_samples": 3,
+  "n_clusters": 2,
+  "n_noise": 12,
+  "noise_pct": 16.216216216216218,
+  "silhouette_non_noise": 0.4489824757776641,
+  "cluster_sizes": {
+    "-1": 12,
+    "0": 58,
+    "1": 4
+  }
+}

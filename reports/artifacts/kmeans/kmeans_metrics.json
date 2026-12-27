@@ -1,0 +1,18 @@
+{
+  "algorithm": "K-Means",
+  "optimal_k": 6,
+  "inertia_wcss": 110.56573557293584,
+  "silhouette_score": 0.34217263984679136,
+  "calinski_harabasz_score": 31.911387175465297,
+  "davies_bouldin_score": 0.9648663863016281,
+  "bootstrap_ari_mean": 0.9474062686961652,
+  "imputation_sensitivity_ari": 1.0,
+  "cluster_sizes": {
+    "0": 22,
+    "1": 22,
+    "2": 8,
+    "3": 6,
+    "4": 4,
+    "5": 12
+  }
+}
